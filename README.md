@@ -1,16 +1,30 @@
-## Hi there 👋
+# GPM Agency
 
-<!--
-**gpmagency/gpmagency** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GPM Agency (GuestPostsManager.com) is a specialist link building and digital PR agency founded November 2018. Founder Muhammad Tahir.
 
-Here are some ideas to get you started:
+Website: https://guestpostsmanager.com/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+
+* Editorial link building
+* Guest posting
+* Niche edits
+* Digital PR
+* International and iGaming link building
+* White label link building
+* AI search visibility
+* Link gap analysis
+
+## Industries
+
+* SaaS
+* iGaming
+* Fintech
+* crypto/Web3
+
+## Contact
+
+Email: info@guestpostsmanager.com
+Phone and WhatsApp: +971 56 976 3582
+Offices: Ras Al Khaimah, UAE and Faisalabad, Pakistan
+Website: https://guestpostsmanager.com/
